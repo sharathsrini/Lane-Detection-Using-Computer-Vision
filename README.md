@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Lane Detection with Computer Vision: Finding lane lines with Canny edges and the Hough transform"></p>
 
+<p align="center"><a href="https://github.com/sharathsrini/Lane-Detection-Using-Computer-Vision/actions/workflows/run.yml"><img src="https://github.com/sharathsrini/Lane-Detection-Using-Computer-Vision/actions/workflows/run.yml/badge.svg" alt="Find the lanes"></a></p>
+
 The first step every self-driving car course takes: find the lane lines in a dashcam image using nothing but classic image processing. It is short, visual, and a good place to start if you are new to OpenCV.
 
 ### How it works
@@ -21,6 +23,16 @@ flowchart LR
 </table>
 
 Test images are in [`test_images/`](test_images) and clips in [`test_videos/`](test_videos). The write-up, including where it fails (curves, shadows, worn paint), is in [`Finding Lane Lines on the Road.pdf`](Finding%20Lane%20Lines%20on%20the%20Road.pdf).
+
+### Rerun on every push
+
+GitHub Actions loads the pipeline functions straight from the notebook with [`ci/run.py`](ci/run.py), runs them on every image in [`test_images/`](test_images), and checks every frame of the two test videos for a left and a right line.
+
+<table>
+<tr><td width="100%" align="center"><img src="results/test_images.png" width="100%" alt="Lane lines found on the six test images"><br><sub>Latest run on the six test images</sub></td></tr>
+</table>
+
+The run fails if any image or more than 5% of video frames lose a line. Latest numbers: [`results/summary.md`](results/summary.md).
 
 ### Run it
 
