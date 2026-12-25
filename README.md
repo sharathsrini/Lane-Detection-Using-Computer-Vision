@@ -1,5 +1,7 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Lane Detection with Computer Vision: Finding lane lines with Canny edges and the Hough transform"></p>
 
+> *A learning project from 2018, kept for reference and no longer maintained. The work continues in [Advanced lane finding](https://github.com/sharathsrini/Advance-Lane-Detection).*
+
 <p align="center"><a href="https://github.com/sharathsrini/Lane-Detection-Using-Computer-Vision/actions/workflows/run.yml"><img src="https://github.com/sharathsrini/Lane-Detection-Using-Computer-Vision/actions/workflows/run.yml/badge.svg" alt="Find the lanes"></a></p>
 
 The first step every self-driving car course takes: find the lane lines in a dashcam image using nothing but classic image processing. It is short, visual, and a good place to start if you are new to OpenCV.
@@ -44,6 +46,10 @@ jupyter notebook "Finding Lane Lines- CARND-Term-1- Submission.ipynb"
 ```
 
 Next step: [Advanced Lane Finding](https://github.com/sharathsrini/Advance-Lane-Detection) handles curves with a bird's-eye warp and polynomial fits.
+
+### Credits
+
+The first project of Udacity's Self-Driving Car Engineer Nanodegree. The brief, the test images and videos and some helper functions in the notebook are Udacity's.
 
 ---
 
